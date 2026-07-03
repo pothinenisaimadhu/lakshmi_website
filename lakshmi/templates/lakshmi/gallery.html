@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+
+<style>
+    p.solid {border-style: solid;}
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    {% if title %}
+        <title>lsd - {{ title }}</title>
+    {% else %}
+        <title>lakshmisarees and dress</title>
+    {% endif %}
+</head>
+<link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+<body>
+    <h1></h1>
+    <header> 
+        <nav>
+            <div class="nav" id="ex1">
+                <a href="{% url 'lakshmi-home' %}"><img src={% static "img\MLM.jpg" %} width="70" height="70" ></a><br>
+                
+                <!---------------- top line -->
+                
+                    
+                    <a href="{% url 'lakshmi-home' %}"> HOME</a>
+                    <li>
+                        <a href="#">Pages</a>
+    
+                        <ul class="submenu">
+
+                            <li class="submenu-item"><a href="{% url 'lakshmi-about' %}">About</a></li>
+                            <li class="submenu-item"><a href="{% url 'lakshmi-gallery' %}">Gallery</a></li>
+                            <li class="submenu-item"><a href="{% url 'lakshmi-faq' %}">FAQ</a></li>
+                            <li class="submenu-item"><a href="{% url 'lakshmi-er' %}">404</a></li>
+                            <li class="submenu-item"><a href="{% url 'lakshmi-soon' %}">Coming soon</a></li>
+                        </ul>
+                    </li>    	
+                    <input name="fsrch" id="fsrch" placeholder="Search what you want" maxlength="100" size="50">			
+                    
+            </div>
+            
+
+        </nav>
+    </header>
+
+</body>
+
+</html>
